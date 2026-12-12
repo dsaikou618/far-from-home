@@ -13,8 +13,7 @@ interface Props {
   schema?: Record<string, unknown>;
 }
 
-const { title, description, canonical, ogType = "website", schema } =
-  Astro.props;
+const { title, description, canonical, ogType = "website", schema } = Astro.props;
 ---
 
 <!doctype html>
@@ -37,23 +36,15 @@ const { title, description, canonical, ogType = "website", schema } =
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <link
-      rel="icon"
-      href={`${basePath}favicon.svg`}
-      type="image/svg+xml"
-    />
-    {
-      schema && (
-        <script
-          type="application/ld+json"
-          is:inline
-          set:html={JSON.stringify(schema)}
-        ></script>
-      )
-    }
+    <link rel="icon" href={`${basePath}favicon.svg`} type="image/svg+xml" />
+    {schema && (
+      <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+    )}
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main">
+      Skip to content
+    </a>
     <Header />
     <main id="main">
       <slot />
