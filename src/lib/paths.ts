@@ -9,5 +9,4 @@ export const canonicalUrl = (site: URL | undefined, origin: string) =>
 
 export const entryUrl = (id: string) => `${basePath}journal/${id}/`;
 
-export const assetUrl = (path: string) =>
-  `${basePath}${path.replace(/^\/+/, "")}`;
+export const assetUrl = (path: string) => `${basePath}${path.replace(/^\/+/, "")}`;

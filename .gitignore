@@ -10,3 +10,5 @@ DESIGN.md
 .playwright-mcp/
 
 .playwright-cli/
+.worktrees/
+.serena/
